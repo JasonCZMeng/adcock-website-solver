@@ -1,0 +1,5 @@
+node_modules/
+.firecrawl/
+finish-proof.png
+error-screenshot.png
+dist/
