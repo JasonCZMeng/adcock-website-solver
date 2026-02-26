@@ -40,3 +40,7 @@ Step 30/30  ------  FINISH  211ms
   Total time:  4200ms (including startup)
 ============================================
 ```
+
+## Proof
+
+![Finish page screenshot](finish-proof.png)
